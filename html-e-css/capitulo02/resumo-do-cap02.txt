@@ -1,0 +1,63 @@
+	O segundo capítulo do livro apresenta a base de uma página html, da estrutura tags e o que
+deve ser obrigatório num documento html.
+
+Tags
+--> todos conteúdos de um documento html são escritos dentro de tags. As tags são representadas 
+entre os sinais <e>. Há uma tag responsável pela abertura <e> e outra pelo fechamento </e>. Note
+que toda tag de fechamento tem uma "/".
+   Existem tags que não tem fechamento, estas são denominadas "tags vazias".
+	--> exemplos:
+		I)<h2></h2>	--> cabeçalhos/títulos
+		II)<p></p>	--> paragráfos
+		III)<img>	--> marca uma imagem
+		IV)<hr>		--> cria uma linha horizontal 
+		(veja o exercício0.1)
+
+Elemento
+--> um elemento é um par fe tags(abertura e fechamento), veja o elemento paragráfo(p) ou de 
+cabeçalho (h2), ou ainda o de linha horizontal (hr).
+
+Estrutura miníma de um documento html:
+<!doctype html>			--> ele identifica o tipo de documento, toda marcação html deve
+				declarar o tipo de documento (doctype).
+
+<html lang="pt-br">		-->é o elemento raiz do documento
+				--> o elemento 'lang="pt-br"' é um par atributo/valor, ele indica a 
+				língua em que o documento será escrita.
+
+<head>				--> é uma sessão que se coloca características e informações sobre o
+				 documento html.
+
+	<title>Documento HTML	--> é o elemento que dá título ao documento (o título aparece na aba
+	</title>		 da página).
+	
+	
+	<meta charset="utf-8">	--> o elemento 'meta' adiciona informações na página. 
+				'charset="utf-8"' é um par atributo/valor, ele indica em que lígua o
+				documento html será escrito.
+</head>
+
+<body>				--> body é uma sessão em que todo conteúdo escrito aqui vai ser 
+				renderizado pelo navegador, o que diferencia da sessão head, em que 
+				os conteúdos não são renderizados.
+
+	<!--e -->		--> comentário 
+	
+	<h1>Lorem Ipsum</h1>	--> o elemento 'h1' é um cabeçalho/ título. Ele tem seis variantes 
+				(h1,h2,h3,..,h6), sendo h1 um título e o restante seus subtítulos.
+	<p></p>			--> paragráfo.
+
+	
+</body>
+</html>
+
+Notas:
+	A marcação html não respeita quebra linhas ou espaços (além do convencional) em branco. 
+Isso significa que mesmo que eu escreva um paragráfo e começe a pular espaços ou linhas, o documento, 
+quando for rederizado, aparecerá sem essas alterações, com espaços comuns de texto.
+
+Elementos nível de bloco
+	--> são elementos que causam quebra de linha, por exemplo h1 e hr.
+
+Elementos inline (em linha)
+	--> são elementos que não causam quebra de linha, por exemplo p.
